@@ -1,0 +1,39 @@
+---
+import Site from "../layouts/Site.astro";
+const releases = [
+	{ build: "25", date: "November 27, 2026", items: [
+		"Share a place with your household: invite people, choose can edit or view only, see who's in a place, leave a place shared with you.",
+		"Places shared with you show the owner's name, like “Home · Eric's”.",
+		"Screens now handle a place disappearing (deleted or no longer shared) without trouble.",
+	]},
+	{ build: "20", date: "November 27, 2026", items: [
+		"New app icon.",
+		"Search all your places from any place, with an inline Home | All places switch.",
+		"Better with large text and VoiceOver.",
+	]},
+	{ build: "16–18", date: "November 27, 2026", items: [
+		"Search names and notes, with where each result is.",
+		"Clear iCloud status, and a choice to use Stowbook on one device without iCloud.",
+		"iPad sidebar with your places and rooms.",
+	]},
+	{ build: "11–14", date: "November 27, 2026", items: [
+		"First builds: places, rooms, containers and items, photos, moving (also between places) and delete with Undo.",
+	]},
+];
+---
+<Site title="What's new" description="What changed in each Stowbook test build.">
+	<div class="wrap narrow page">
+		<h1>What's new</h1>
+		<p class="lead">What changed in each test build. TestFlight shows the build number under the app's name.</p>
+		{releases.map((r) => (
+			<section>
+				<h2>Build {r.build}</h2>
+				<p class="date">{r.date}</p>
+				<ul>{r.items.map((i) => <li>{i}</li>)}</ul>
+			</section>
+		))}
+	</div>
+</Site>
+<style>
+	.date { color: var(--muted); margin-top: -.5rem; }
+</style>

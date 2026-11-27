@@ -1,50 +1,98 @@
 ---
-import BaseHead from '../components/BaseHead.astro';
-import Header from '../components/Header.astro';
-import Footer from '../components/Footer.astro';
-import { SITE_TITLE, SITE_DESCRIPTION } from '../consts';
+import Site from "../layouts/Site.astro";
+const features = [
+	{ icon: "🔎", title: "Find anything", text: "Type “drill” and see exactly where it is: Home › Garage › Shelf 2 › Red bin. Search covers names and notes, across every place you have." },
+	{ icon: "📦", title: "Organized like your house", text: "Rooms, bins, boxes, drawers, a toolbox full of tools: anything can hold anything, as deep as you need. Move things when you reorganize." },
+	{ icon: "⚡️", title: "Fast to add", text: "A name is all it takes. Add a photo, a quantity or notes when they help. “Save & add another” gets a whole bin entered in a minute." },
+	{ icon: "👥", title: "Shared with your household", text: "Share a place with the people who use it, so everyone sees and updates the same inventory. Give someone view-only access if you like." },
+	{ icon: "📶", title: "Works in the garage", text: "Everything works offline and syncs when you're back. iPhone, iPad and Mac stay up to date with each other." },
+	{ icon: "🏠", title: "More than one place", text: "Home, a storage unit, a cabin: each place has its own rooms and can be shared with different people." },
+];
 ---
+<Site>
+	<section class="hero">
+		<div class="wrap hero-grid">
+			<div>
+				<img class="appicon" src="/icon.png" alt="Stowbook app icon" width="96" height="96" />
+				<h1>Know where everything is.</h1>
+				<p class="lead">Stowbook is a home inventory for iPhone, iPad and Mac. Put things in rooms, bins and boxes, add a photo if you want, and find anything in seconds.</p>
+				<p class="cta">
+					<a class="button" href="/get-started">Get early access</a>
+					<a class="button secondary" href="#privacy">Private by design</a>
+				</p>
+				<p class="note"><span class="pill">Early access</span> Stowbook is in testing with friends and family. It's free while we test.</p>
+			</div>
+			<div class="phones">
+				<img class="shot back" src="/screens/iphone-search.jpg" alt="Searching for tape shows where each match is" width="550" height="1196" />
+				<img class="shot front" src="/screens/iphone-redbin.jpg" alt="A red bin with its photo, path and contents" width="550" height="1196" />
+			</div>
+		</div>
+	</section>
 
-<!doctype html>
-<html lang="en">
-	<head>
-		<BaseHead title={SITE_TITLE} description={SITE_DESCRIPTION} />
-	</head>
-	<body>
-		<Header />
-		<main>
-			<h1>🧑‍🚀 Hello, Astronaut!</h1>
-			<p>
-				Welcome to the official <a href="https://astro.build/">Astro</a> blog starter template. This
-				template serves as a lightweight, minimally-styled starting point for anyone looking to build
-				a personal website, blog, or portfolio with Astro.
-			</p>
-			<p>
-				This template comes with a few integrations already configured in your
-				<code>astro.config.mjs</code> file. You can customize your setup with
-				<a href="https://astro.build/integrations">Astro Integrations</a> to add tools like Tailwind,
-				React, or Vue to your project.
-			</p>
-			<p>Here are a few ideas on how to get started with the template:</p>
-			<ul>
-				<li>Edit this page in <code>src/pages/index.astro</code></li>
-				<li>Edit the site header items in <code>src/components/Header.astro</code></li>
-				<li>Add your name to the footer in <code>src/components/Footer.astro</code></li>
-				<li>Check out the included blog posts in <code>src/content/blog/</code></li>
-				<li>Customize the blog post page layout in <code>src/layouts/BlogPost.astro</code></li>
-			</ul>
-			<p>
-				Have fun! If you get stuck, remember to <a href="https://docs.astro.build/"
-					>read the docs
-				</a> or <a href="https://astro.build/chat">join us on Discord</a> to ask questions.
-			</p>
-			<p>
-				Looking for a blog template with a bit more personality? Check out <a
-					href="https://github.com/Charca/astro-blog-template"
-					>astro-blog-template
-				</a> by <a href="https://twitter.com/Charca">Maxi Ferreira</a>.
-			</p>
-		</main>
-		<Footer />
-	</body>
-</html>
+	<section class="wrap">
+		<h2>Everything has a place. Now you can find it.</h2>
+		<div class="grid">
+			{features.map((f) => (
+				<div class="card feature">
+					<div class="ficon" aria-hidden="true">{f.icon}</div>
+					<h3>{f.title}</h3>
+					<p>{f.text}</p>
+				</div>
+			))}
+		</div>
+	</section>
+
+	<section class="wrap ipad">
+		<h2>Big screens too</h2>
+		<p class="lead">On iPad and Mac, your places and rooms sit in a sidebar. On the Mac, the usual shortcuts work: <kbd>⌘N</kbd> to add, <kbd>⇧⌘M</kbd> to move.</p>
+		<img class="shot wide" src="/screens/ipad-home.jpg" alt="Stowbook on iPad with places and rooms in a sidebar" width="1400" height="2031" loading="lazy" />
+	</section>
+
+	<section class="wrap" id="privacy">
+		<div class="card privacy">
+			<h2>Your stuff stays yours</h2>
+			<p>Your inventory lives on your devices and in <strong>your own iCloud account</strong>. We don't have servers, accounts or analytics, and we can't see your data. Turn on Advanced Data Protection in iCloud and it's end-to-end encrypted.</p>
+			<p><a href="/privacy">Read the privacy policy →</a></p>
+		</div>
+	</section>
+
+	<section class="wrap">
+		<h2>Want to try it?</h2>
+		<p class="lead">Stowbook is in early testing on TestFlight, Apple's app for trying apps before they're released. <a href="/get-started">Here's how to join and get going.</a></p>
+	</section>
+</Site>
+
+<style>
+	.hero { background: radial-gradient(1200px 500px at 80% -10%, color-mix(in srgb, var(--teal) 22%, transparent), transparent),
+		radial-gradient(900px 500px at 0% 0%, color-mix(in srgb, var(--blue) 14%, transparent), transparent); padding: 3.5rem 0 2rem; }
+	.hero-grid { display: grid; grid-template-columns: 1.1fr 1fr; gap: 2rem; align-items: center; }
+	.appicon { border-radius: 22px; box-shadow: 0 10px 30px rgba(0,0,0,.18); margin-bottom: 1.2rem; }
+	.cta { display: flex; gap: .75rem; flex-wrap: wrap; margin: 1.5rem 0 1rem; }
+	.note { color: var(--muted); font-size: .95rem; }
+	.phones { position: relative; height: 560px; }
+	.shot { border-radius: 34px; box-shadow: 0 20px 50px rgba(0,0,0,.22); border: 1px solid var(--line); }
+	.phones .shot { position: absolute; width: 250px; }
+	.phones .front { right: 4%; top: 10px; }
+	.phones .back { right: 42%; top: 60px; transform: rotate(-5deg); opacity: .95; }
+	.grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1rem; }
+	.feature h3 { margin-top: .5rem; }
+	.feature p { margin: .3rem 0 0; color: var(--muted); }
+	.ficon { font-size: 1.8rem; }
+	.ipad .wide { display: block; width: min(100%, 640px); margin: 1.5rem auto 0; border-radius: 26px; }
+	.privacy { background: linear-gradient(135deg, color-mix(in srgb, var(--teal) 14%, var(--card)), color-mix(in srgb, var(--blue) 12%, var(--card))); margin-top: 3rem; }
+	.privacy h2 { margin-top: .25rem; }
+	@media (max-width: 860px) {
+		.hero-grid { grid-template-columns: 1fr; }
+		.phones { height: 470px; }
+		.phones .shot { width: 210px; }
+		.phones .front { right: 8%; }
+		.phones .back { right: 45%; }
+		.grid { grid-template-columns: 1fr 1fr; }
+	}
+	@media (max-width: 560px) {
+		.grid { grid-template-columns: 1fr; }
+		.phones { height: 400px; }
+		.phones .shot { width: 175px; }
+		.phones .back { right: 40%; }
+	}
+</style>

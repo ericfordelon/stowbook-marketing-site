@@ -1,0 +1,65 @@
+---
+import Site from "../layouts/Site.astro";
+---
+<Site title="Help" description="Answers about using Stowbook: places, rooms, photos, search, sync, sharing, iPad and Mac.">
+	<div class="wrap narrow page">
+		<h1>Help</h1>
+		<p class="lead">Can't find your answer? Email <a href="mailto:ericsonf@gmail.com?subject=Stowbook%20help">ericsonf@gmail.com</a>.</p>
+
+		<h2 id="basics">The basics</h2>
+		<details><summary>Places, rooms, containers and items: what's the difference?</summary>
+			<p>A <strong>place</strong> is a home, storage unit or cabin. Inside a place you have <strong>rooms</strong> (Garage, Kitchen, even Car), <strong>containers</strong> (shelves, bins, boxes, drawers) and <strong>items</strong>. Anything can hold anything, so a toolbox can be an item with tools inside. You can change something's kind at any time.</p></details>
+		<details><summary>Do I need a room for everything?</summary>
+			<p>No. Things can sit directly in a place; they show under <em>Not in a room</em>.</p></details>
+		<details><summary>How do I move things?</summary>
+			<p>Long-press something (right-click on a Mac) and choose <em>Move…</em>, or open it and use <em>⋯ → Move</em>. Pick the destination by tapping down through places, rooms and containers, or search for it, then tap <em>Move Here</em>. Everything inside comes along. To move several at once on iPhone, tap <em>Edit</em>, select them, then <em>Move</em>.</p></details>
+		<details><summary>Can I move things to a different place, like my storage unit?</summary>
+			<p>Yes, the same way. If the other place is shared, Stowbook tells you who will be able to see what you're moving. Moving into a shared place needs an internet connection.</p></details>
+		<details><summary>I deleted something by mistake.</summary>
+			<p>Tap <em>Undo</em> on the bar at the bottom within a few seconds. When you delete a container with things inside, Stowbook asks whether to delete everything or keep the contents and move them up a level.</p></details>
+		<details><summary>How does search work?</summary>
+			<p>Search matches names and notes, ignoring capitals and accents. Inside a room or container, you can search just there or the whole place; with more than one place you can search all of them. Every result shows where it is.</p></details>
+		<details><summary>Photos</summary>
+			<p>Photos are optional. Add them from the camera or your library, several per item. The first one shows in lists; open a photo and choose <em>Use as cover</em> to pick another. Photos are resized to save iCloud space.</p></details>
+
+		<h2 id="sync">Sync, iCloud and your data</h2>
+		<details><summary>Where is my data?</summary>
+			<p>On your devices and in your own iCloud account. We don't have servers and can't see it. See the <a href="/privacy">privacy policy</a>.</p></details>
+		<details><summary>Does it work offline?</summary>
+			<p>Yes, everything. Changes sync when you're back online.</p></details>
+		<details><summary>What does the cloud icon mean?</summary>
+			<p>It shows sync: a check when up to date, arrows while syncing, a crossed-out cloud when offline, and orange when something needs you (for example, iCloud is full). Tap it for details.</p></details>
+		<details><summary>My other device doesn't show a change.</summary>
+			<p>Give it a minute, and make sure both devices are online and signed in to the same Apple Account with iCloud on. Opening the app on the other device helps it check for changes. If it still doesn't show up, tap the cloud icon → <em>Copy details</em> on both devices and send them to us.</p></details>
+		<details><summary>Can I use Stowbook without iCloud?</summary>
+			<p>Yes, on one device. Choose <em>Use on this device only</em> on the notice. Without iCloud there's no sync, backup or sharing. Sign in any time later and it starts syncing.</p></details>
+		<details><summary>“iCloud is full”</summary>
+			<p>Your changes are saved on the device and will sync once there's space. Free up iCloud storage in Settings. For a place someone shared with you, it's their iCloud that's full; ask them.</p></details>
+
+		<h2 id="sharing">Sharing</h2>
+		<details><summary>How do I share a place?</summary>
+			<p>Open it, tap <em>⋯ → Share [place]…</em>, and invite people by Messages, Mail, AirDrop or a link. Choose whether they can make changes or only view. You share a whole place (like Home), not single rooms.</p></details>
+		<details><summary>How do I join a place someone shared with me?</summary>
+			<p>Tap the invitation on your iPhone or iPad with Stowbook installed. The place appears as <em>Home · Their name</em> and opens while it downloads.</p></details>
+		<details><summary>Who can see and change a shared place?</summary>
+			<p>Everyone the owner invited. People with view-only access can look and search but not change anything. Only the owner can invite people.</p></details>
+		<details><summary>How do I change someone's access, remove them, or stop sharing?</summary>
+			<p>As the owner: <em>⋯ → Sharing… → Add People or Manage…</em>. Removed people lose the place from their devices; everything stays with you.</p></details>
+		<details><summary>How do I leave a place someone shared with me?</summary>
+			<p><em>⋯ → Sharing… → Leave</em>. It's removed from your devices, and you'd need a new invitation to come back.</p></details>
+		<details><summary>Whose iCloud storage does a shared place use?</summary>
+			<p>The owner's, including photos other people add.</p></details>
+
+		<h2 id="devices">iPad and Mac</h2>
+		<details><summary>How is it different on iPad and Mac?</summary>
+			<p>Places and their rooms are in a sidebar. On the Mac, click to select, <kbd>⌘</kbd>-click to select several, double-click to open, right-click to move or delete. Shortcuts: <kbd>⌘N</kbd> add, <kbd>⇧⌘M</kbd> move, <kbd>⌘⌫</kbd> delete.</p></details>
+		<details><summary>Is there a Mac version I can install?</summary>
+			<p>Not yet during early testing; iPhone and iPad come first through TestFlight.</p></details>
+
+		<h2 id="trouble">Something's wrong</h2>
+		<details><summary>The app crashed.</summary>
+			<p>Tap <em>Share</em> on the message TestFlight shows, so we get the crash report, and tell us what you were doing.</p></details>
+		<details><summary>Something looks wrong after syncing.</summary>
+			<p>Stowbook tidies up after sync hiccups by itself: anything that loses track of where it was for more than a day goes into an <em>Unfiled</em> room so you can put it back. If something's still off, send us <em>Copy details</em> from the cloud icon.</p></details>
+	</div>
+</Site>

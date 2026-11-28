@@ -3,7 +3,9 @@ title: "You own two of everything you can't find"
 description: "The second tape measure, the third phone charger, the scissors that are definitely somewhere. Why it keeps happening, and what actually stops it."
 date: 2026-11-27
 draft: false
-image: /blog/two-of-everything.jpg
+image: /blog/two-of-everything-photo.jpg
+imageCredit: "Photo: Erik Mclean, Pexels"
+imageCreditUrl: https://www.pexels.com/photo/close-up-photo-of-measuring-tape-4048078/
 ---
 
 You know there's a tape measure in the house. You saw it in March. It was yellow.

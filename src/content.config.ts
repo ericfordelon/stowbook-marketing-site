@@ -10,6 +10,9 @@ const blog = defineCollection({
 		date: z.coerce.date(),
 		draft: z.boolean().default(false),
 		image: z.string().optional(),
+		// "Photo: Name, Pexels" with a link, shown under the feature image.
+		imageCredit: z.string().optional(),
+		imageCreditUrl: z.string().url().optional(),
 	}),
 });
 

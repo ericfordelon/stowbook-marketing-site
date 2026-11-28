@@ -8,7 +8,7 @@ imageCredit: "Photo: Lisa Fotios, Pexels"
 imageCreditUrl: https://www.pexels.com/photo/three-pairs-of-shoes-on-brown-rug-1909015/
 ---
 
-*This post comes from the mom in our house. Stowbook was partly her idea.*
+*This post was the idea of the mom in our house, and it's told from her side.*
 
 It's 7:40 on a school morning.
 
@@ -80,7 +80,7 @@ The first week I still got asked. I answered with "Did you check Stowbook?" Afte
 
 ## Where Stowbook comes in
 
-That's what we built Stowbook to be. We share our home with the whole family, and everyone sees the same
+That's what Stowbook does for us. We share our home with the whole family, and everyone sees the same
 rooms, bins and the things inside them, with photos if you want them. Search for "cleats" and it shows
 exactly where they are. My husband adds the jumper cables when he puts them away. The older kids look
 things up themselves, and you can share it as view only if you'd rather they didn't move things around.

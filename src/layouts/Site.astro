@@ -3,10 +3,12 @@ interface Props { title?: string; description?: string; }
 const { title, description = "Stowbook is a home inventory app for iPhone, iPad and Mac. Know where everything is, with your data in your own iCloud." } = Astro.props;
 const fullTitle = title ? `${title} · Stowbook` : "Stowbook: know where everything is";
 const path = Astro.url.pathname.replace(/\/$/, "") || "/";
+const section = "/" + (path.split("/")[1] ?? "");
 const nav = [
 	{ href: "/get-started", label: "Get started" },
 	{ href: "/help", label: "Help" },
 	{ href: "/whats-new", label: "What's new" },
+	{ href: "/blog", label: "Blog" },
 ];
 ---
 <!doctype html>
@@ -28,14 +30,14 @@ const nav = [
 			<div class="wrap bar">
 				<a class="brand" href="/"><img src="/icon.png" alt="" width="32" height="32" /> Stowbook</a>
 				<nav>
-					{nav.map((n) => <a href={n.href} aria-current={path === n.href ? "page" : undefined}>{n.label}</a>)}
+					{nav.map((n) => <a href={n.href} aria-current={path === n.href || section === n.href ? "page" : undefined}>{n.label}</a>)}
 				</nav>
 			</div>
 		</header>
 		<main><slot /></main>
 		<footer class="foot">
 			<div class="wrap">
-				<p><a href="/get-started">Get started</a> · <a href="/help">Help</a> · <a href="/whats-new">What's new</a> · <a href="/privacy">Privacy</a> · <a href="mailto:hello@stowbook.com">Contact</a></p>
+				<p><a href="/get-started">Get started</a> · <a href="/help">Help</a> · <a href="/whats-new">What's new</a> · <a href="/blog">Blog</a> · <a href="/privacy">Privacy</a> · <a href="mailto:hello@stowbook.com">Contact</a></p>
 				<p class="small">Stowbook keeps your inventory in your own iCloud. We don't run servers and can't see it.</p>
 				<p class="small">© 2026 Stowbook. iPhone, iPad, Mac and iCloud are trademarks of Apple Inc.</p>
 			</div>

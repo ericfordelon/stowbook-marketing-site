@@ -5,6 +5,7 @@ date: 2026-11-20T18:00:00Z
 category: small-business
 draft: false
 image: /blog/landlord-units.jpg
+imageAlt: "A hand holding house keys over a table in a modern home"
 imageCredit: "Photo: Jakub Zerdzicki, Pexels"
 imageCreditUrl: https://www.pexels.com/photo/keys-to-new-home-with-modern-interior-design-29726512/
 ---
@@ -59,4 +60,4 @@ notes.
 If a co-owner, a partner or a handyman helps out, share the unit with them, as view only if you prefer.
 Only share what you mean to. Each place is shared separately, and it all lives in your own iCloud.
 
-Stowbook is free while we test it. [Here's how to join](/get-started).
+Stowbook is free while we test it. [Here's how to join](/get-started/).

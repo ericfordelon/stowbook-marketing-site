@@ -5,6 +5,7 @@ date: 2026-11-28T03:00:00Z
 category: home
 draft: false
 image: /blog/mom-wheres-my.jpg
+imageAlt: "A family’s shoes lined up on the doormat by the front door"
 imageCredit: "Photo: Lisa Fotios, Pexels"
 imageCreditUrl: https://www.pexels.com/photo/three-pairs-of-shoes-on-brown-rug-1909015/
 ---
@@ -89,4 +90,4 @@ things up themselves, and you can share it as view only if you'd rather they did
 Everything stays in your own iCloud. And the next time someone yells "Mom, where's my…?", the answer is
 already on their phone.
 
-Stowbook is free while we test it. [Here's how to join](/get-started).
+Stowbook is free while we test it. [Here's how to join](/get-started/).

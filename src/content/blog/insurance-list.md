@@ -5,6 +5,7 @@ date: 2026-11-28T07:00:00Z
 category: storage
 draft: false
 image: /blog/insurance-list.jpg
+imageAlt: "A furnished living room with a sofa, armchair, rug and lamps"
 imageCredit: "Photo: Gabriela Pons, Pexels"
 imageCreditUrl: https://www.pexels.com/photo/cozy-living-room-design-with-warm-light-7851906/
 ---
@@ -72,4 +73,4 @@ shared with the people you live with, so it isn't only in one person's head.
 
 We hope you never need it for this. But if you do, you'll be glad you made it on a quiet Tuesday.
 
-Stowbook is free while we test it. [Here's how to join](/get-started).
+Stowbook is free while we test it. [Here's how to join](/get-started/).

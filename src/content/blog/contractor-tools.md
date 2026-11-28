@@ -5,6 +5,7 @@ date: 2026-11-13T18:00:00Z
 category: small-business
 draft: false
 image: /blog/contractor-tools.jpg
+imageAlt: "Power tools on a workbench in a home workshop"
 imageCredit: "Photo: Orhun Rüzgar ÖZ, Pexels"
 imageCreditUrl: https://www.pexels.com/photo/power-tools-on-a-wooden-surface-6154662/
 ---
@@ -60,4 +61,4 @@ everything that's lent out or left somewhere. Move a tool from the garage to the
 taps. Search "hole saw" from the job site and see where it is before you start driving.
 
 Share it with your partner or your crew, as view only if you'd rather they didn't change it. It lives in
-your own iCloud. Stowbook is free while we test it. [Here's how to join](/get-started).
+your own iCloud. Stowbook is free while we test it. [Here's how to join](/get-started/).

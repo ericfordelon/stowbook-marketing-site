@@ -5,6 +5,7 @@ date: 2026-11-27T18:00:00Z
 category: home
 draft: false
 image: /blog/two-of-everything-photo.jpg
+imageAlt: "A yellow tape measure stretched across a dark wood floor"
 imageCredit: "Photo: Erik Mclean, Pexels"
 imageCreditUrl: https://www.pexels.com/photo/close-up-photo-of-measuring-tape-4048078/
 ---
@@ -86,4 +87,4 @@ your list is yours.
 You don't have to catalog the whole house on day one. Start with the garage shelf you're always digging
 through. Next time you're about to buy a second tape measure, look it up first.
 
-We're testing Stowbook now, and it's free while we do. [Here's how to join](/get-started).
+We're testing Stowbook now, and it's free while we do. [Here's how to join](/get-started/).

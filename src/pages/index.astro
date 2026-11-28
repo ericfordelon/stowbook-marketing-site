@@ -8,8 +8,16 @@ const features = [
 	{ icon: "📶", title: "Works in the garage", text: "Everything works offline and syncs when you're back. iPhone, iPad and Mac stay up to date with each other." },
 	{ icon: "🏠", title: "More than one place", text: "Home, a storage unit, a cabin: each place has its own rooms and can be shared with different people." },
 ];
+const jsonLd = [
+	{ "@context": "https://schema.org", "@type": "Organization", name: "Stowbook", url: "https://stowbook.com/",
+	  logo: "https://stowbook.com/icon.png", email: "hello@stowbook.com" },
+	{ "@context": "https://schema.org", "@type": "MobileApplication", name: "Stowbook", operatingSystem: "iOS 18 or later",
+	  applicationCategory: "LifestyleApplication", url: "https://stowbook.com/",
+	  description: "A home inventory app for iPhone and iPad: rooms, bins and the things in them, with photos, search and household sharing, kept in your own iCloud.",
+	  offers: { "@type": "Offer", price: "0", priceCurrency: "USD" } },
+];
 ---
-<Site>
+<Site jsonLd={jsonLd}>
 	<section class="hero">
 		<div class="wrap hero-grid">
 			<div>
@@ -17,7 +25,7 @@ const features = [
 				<h1>Know where everything is.</h1>
 				<p class="lead">Stowbook is a home inventory for iPhone, iPad and Mac. Put things in rooms, bins and boxes, add a photo if you want, and find anything in seconds.</p>
 				<p class="cta">
-					<a class="button" href="/get-started">Get early access</a>
+					<a class="button" href="/get-started/">Get early access</a>
 					<a class="button secondary" href="#privacy">Private by design</a>
 				</p>
 				<p class="devices"> For iPhone and iPad · Mac coming soon · Requires iOS 18 or later</p>
@@ -53,14 +61,14 @@ const features = [
 		<div class="card privacy">
 			<h2>Your stuff stays yours</h2>
 			<p>Your inventory lives on your devices and in <strong>your own iCloud account</strong>. We don't have servers, accounts or analytics, and we can't see your data. Turn on Advanced Data Protection in iCloud and it's end-to-end encrypted.</p>
-			<p><a href="/privacy">Read the privacy policy →</a></p>
+			<p><a href="/privacy/">Read the privacy policy →</a></p>
 		</div>
 	</section>
 
 	<section class="wrap">
 		<h2>Want to try it?</h2>
-		<p class="lead">Stowbook is in early testing on TestFlight, Apple's app for trying apps before they're released. <a href="/get-started">Here's how to join and get going.</a></p>
-		<p class="cta"><a class="button" href="/get-started">Get started</a> <a class="button secondary" href="https://apps.apple.com/app/testflight/id899247664">Get TestFlight</a></p>
+		<p class="lead">Stowbook is in early testing on TestFlight, Apple's app for trying apps before they're released. <a href="/get-started/">Here's how to join and get going.</a></p>
+		<p class="cta"><a class="button" href="/get-started/">Get started</a> <a class="button secondary" href="https://apps.apple.com/app/testflight/id899247664">Get TestFlight</a></p>
 	</section>
 </Site>
 

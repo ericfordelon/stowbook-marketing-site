@@ -5,6 +5,7 @@ date: 2026-11-28T05:00:00Z
 category: storage
 draft: false
 image: /blog/storage-unit.jpg
+imageAlt: "A red self-storage unit door, padlocked, numbered 0004"
 imageCredit: "Photo: Jan van der Wolf, Pexels"
 imageCreditUrl: https://www.pexels.com/photo/red-storage-unit-with-padlock-and-number-38573375/
 ---
@@ -86,4 +87,4 @@ few at a time.
 Your list stays in your own iCloud. And the next time you're about to buy something you already own,
 you can check the storage unit first, without driving there.
 
-Stowbook is free while we test it. [Here's how to join](/get-started).
+Stowbook is free while we test it. [Here's how to join](/get-started/).

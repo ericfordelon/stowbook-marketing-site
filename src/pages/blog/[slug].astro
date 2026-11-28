@@ -10,21 +10,31 @@ const { post } = Astro.props;
 const { Content } = await render(post);
 const date = fmtDate(post.data.date);
 const category = categoryOf(post.data.category);
+const url = new URL(`/blog/${post.id}/`, "https://stowbook.com").href;
+const jsonLd = {
+	"@context": "https://schema.org", "@type": "BlogPosting",
+	headline: post.data.title, description: post.data.description, url, mainEntityOfPage: url,
+	datePublished: post.data.date.toISOString(), articleSection: category.label,
+	...(post.data.image && { image: new URL(post.data.image, "https://stowbook.com").href }),
+	author: { "@type": "Organization", name: "Stowbook", url: "https://stowbook.com/" },
+	publisher: { "@type": "Organization", name: "Stowbook", logo: { "@type": "ImageObject", url: "https://stowbook.com/icon.png" } },
+};
 ---
-<Site title={post.data.title} description={post.data.description} image={post.data.image}>
+<Site title={post.data.title} description={post.data.description} image={post.data.image} imageAlt={post.data.imageAlt}
+	type="article" published={post.data.date} jsonLd={jsonLd}>
 	<article class="wrap narrow page post">
-		<p class="date"><a href="/blog">Blog</a> › <a href={`/blog/topic/${category.slug}`}>{category.label}</a> · {date}</p>
+		<p class="date"><a href="/blog/">Blog</a> › <a href={`/blog/topic/${category.slug}/`}>{category.label}</a> · {date}</p>
 		<h1>{post.data.title}</h1>
 		{post.data.image && (
 			<figure class="hero">
-				<img src={post.data.image} alt="" width="1600" height="900" />
+				<img src={post.data.image} alt={post.data.imageAlt ?? ""} width="1600" height="900" />
 				{post.data.imageCredit && <figcaption>{post.data.imageCreditUrl ? <a href={post.data.imageCreditUrl}>{post.data.imageCredit}</a> : post.data.imageCredit}</figcaption>}
 			</figure>
 		)}
 		<Content />
 		<aside class="cta">
 			<p><strong>Stowbook</strong> is a home inventory app for iPhone and iPad, shared with your household, kept in your own iCloud. It's free while we test it.</p>
-			<a class="button" href="/get-started">Try Stowbook</a>
+			<a class="button" href="/get-started/">Try Stowbook</a>
 		</aside>
 	</article>
 </Site>

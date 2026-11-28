@@ -1,0 +1,7 @@
+# Images and icons keep their names when unchanged; a new image gets a new name.
+/blog/*.jpg
+  Cache-Control: public, max-age=604800
+/screens/*
+  Cache-Control: public, max-age=604800
+/*.png
+  Cache-Control: public, max-age=86400

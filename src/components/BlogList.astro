@@ -4,14 +4,14 @@ interface Props { posts: any[]; current?: string; }
 const { posts, current } = Astro.props;
 ---
 <nav class="chips" aria-label="Topics">
-	<a href="/blog" aria-current={!current ? "page" : undefined}>All</a>
-	{categories.map((c) => <a href={`/blog/topic/${c.slug}`} aria-current={current === c.slug ? "page" : undefined}>{c.label}</a>)}
+	<a href="/blog/" aria-current={!current ? "page" : undefined}>All</a>
+	{categories.map((c) => <a href={`/blog/topic/${c.slug}/`} aria-current={current === c.slug ? "page" : undefined}>{c.label}</a>)}
 </nav>
 {posts.map((p) => (
 	<article class="post-card">
-		{p.data.image && <a href={`/blog/${p.id}`}><img src={p.data.image} alt="" width="1600" height="900" loading="lazy" /></a>}
-		<p class="meta"><a href={`/blog/topic/${p.data.category}`}>{categoryOf(p.data.category).label}</a> · {fmtDate(p.data.date)}</p>
-		<h2><a href={`/blog/${p.id}`}>{p.data.title}</a></h2>
+		{p.data.image && <a href={`/blog/${p.id}/`}><img src={p.data.image} alt={p.data.imageAlt ?? ""} width="1600" height="900" loading="lazy" /></a>}
+		<p class="meta"><a href={`/blog/topic/${p.data.category}/`}>{categoryOf(p.data.category).label}</a> · {fmtDate(p.data.date)}</p>
+		<h2><a href={`/blog/${p.id}/`}>{p.data.title}</a></h2>
 		<p>{p.data.description}</p>
 	</article>
 ))}

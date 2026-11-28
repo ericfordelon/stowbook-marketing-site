@@ -5,6 +5,7 @@ date: 2026-11-06T18:00:00Z
 category: small-business
 draft: false
 image: /blog/home-business.jpg
+imageAlt: "Shelves full of colorful spools of yarn"
 imageCredit: "Photo: Jonathan Borba, Pexels"
 imageCreditUrl: https://www.pexels.com/photo/wool-rolls-on-shelves-15391101/
 ---
@@ -62,4 +63,4 @@ photo if you like. Search "blue" and see exactly which bin. The **Quantity more 
 you have several of, and **Everything in** shows a whole shelf at once. Share it with whoever helps you
 pack, and they can find things without asking.
 
-It lives in your own iCloud. Stowbook is free while we test it. [Here's how to join](/get-started).
+It lives in your own iCloud. Stowbook is free while we test it. [Here's how to join](/get-started/).

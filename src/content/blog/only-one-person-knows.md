@@ -5,6 +5,7 @@ date: 2026-11-28T02:00:00Z
 category: home
 draft: false
 image: /blog/only-one-person-knows.jpg
+imageAlt: "A man standing among stacks of cardboard boxes, looking for something"
 imageCredit: "Photo: SHVETS production, Pexels"
 imageCreditUrl: https://www.pexels.com/photo/man-between-stacks-of-cardboard-boxes-at-home-7203725/
 ---
@@ -51,7 +52,7 @@ So the knowledge stays with one person, and every question has to go through the
 
 - **Time**, on both sides: the person searching, and the person being asked.
 - **Things bought twice**, because asking felt like too much trouble.
-  ([We've written about that one.](/blog/two-of-everything))
+  ([We've written about that one.](/blog/two-of-everything/))
 - **Things that stay lost** when the search engine is away, or forgets.
 - **A little friction**, every day, over something that shouldn't need a conversation at all.
 
@@ -83,4 +84,4 @@ It all lives in your own iCloud, and the people you share with see only the plac
 
 The next time someone asks where the extension cord is, the answer can be: "It's in Stowbook."
 
-Stowbook is free while we test it. [Here's how to join](/get-started).
+Stowbook is free while we test it. [Here's how to join](/get-started/).

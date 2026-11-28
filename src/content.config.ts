@@ -11,6 +11,8 @@ const blog = defineCollection({
 		draft: z.boolean().default(false),
 		category: z.enum(["home", "storage", "small-business"]),
 		image: z.string().optional(),
+		// Describes the feature image for search engines and screen readers.
+		imageAlt: z.string().optional(),
 		// "Photo: Name, Pexels" with a link, shown under the feature image.
 		imageCredit: z.string().optional(),
 		imageCreditUrl: z.string().url().optional(),

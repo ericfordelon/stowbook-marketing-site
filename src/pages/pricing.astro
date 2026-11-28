@@ -15,7 +15,8 @@ const faqs = [
 	{ q: "Is it really one time?", a: "Yes. Pay once and Stowbook is unlimited for good. No subscription, no renewal." },
 	{ q: "What about while you're testing?", a: "During testing on TestFlight everything is free and unlimited. Pricing starts when Stowbook launches on the App Store." },
 	{ q: "I'm testing Stowbook now. Will I have to pay?", a: "No. Everyone who tests Stowbook before it launches gets Unlimited free, for good, as a thank-you. Your inventory carries over too." },
-	{ q: "Where does my data live?", a: "In your own iCloud, whichever you choose. We don't run servers and can't see your inventory." },
+	{ q: "Where does my data live?", a: "In your own iCloud. We don't run servers and can't see your inventory." },
+	{ q: "Does Stowbook use my iCloud storage?", a: "Yes. Your inventory and photos are stored in your iCloud, so they count toward your iCloud storage, like your other app data. Names and notes take almost no space; photos take the most, so Stowbook resizes them before saving. If your iCloud is full, Stowbook keeps working on your device and syncs once there's space. Places someone shares with you use their iCloud, not yours. iCloud storage comes from Apple (5 GB free, more with iCloud+) and isn't part of the Stowbook price." },
 ];
 ---
 <Site title="Pricing" description="Stowbook is free for up to 50 things. Unlock unlimited once for $4.99: no subscription.">
@@ -37,6 +38,7 @@ const faqs = [
 				<p class="small">Bought in the app through the App Store.</p>
 			</section>
 		</div>
+		<p class="fine">Unlimited means Stowbook doesn't limit what you add. Your inventory and photos are stored in your own iCloud, so how much you can keep also depends on your iCloud storage. <a href="#icloud">More about iCloud storage</a></p>
 
 		<h2>Included in both</h2>
 		<ul class="checks">{included.map((i) => <li>{i}</li>)}</ul>
@@ -44,7 +46,7 @@ const faqs = [
 		<p class="testing"><span class="pill">Early access</span> While we test on TestFlight, Stowbook is free with no limit, and <strong>everyone who tests before launch gets Unlimited free, for good</strong>, as our thank-you. <a href="/get-started/">Join the test</a>.</p>
 
 		<h2>Questions</h2>
-		{faqs.map((f) => <details><summary>{f.q}</summary><p>{f.a}</p></details>)}
+		{faqs.map((f) => <details id={f.q.startsWith("Does Stowbook use my iCloud") ? "icloud" : undefined}><summary>{f.q}</summary><p>{f.a}</p></details>)}
 	</div>
 </Site>
 <style>
@@ -56,6 +58,7 @@ const faqs = [
 	.price span { font-size: 1rem; font-weight: 500; color: var(--muted); }
 	.for { margin: 0 0 .5rem; }
 	.plan .small { color: var(--muted); font-size: .92rem; margin: 0; }
+	.fine { color: var(--muted); font-size: .9rem; margin: 0 0 1rem; }
 	.checks { list-style: none; padding: 0; }
 	.checks li { padding-left: 1.6rem; position: relative; margin: .4rem 0; }
 	.checks li::before { content: "✓"; position: absolute; left: 0; color: var(--teal); font-weight: 700; }

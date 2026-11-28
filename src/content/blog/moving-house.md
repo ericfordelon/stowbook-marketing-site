@@ -4,6 +4,10 @@ description: "Forty boxes marked KITCHEN and MISC, and three weeks later you sti
 date: 2026-11-28T18:00:00Z
 category: home
 draft: true
+image: /blog/moving-house.jpg
+imageAlt: "A hand writing KITCHEN on a cardboard moving box with a black marker"
+imageCredit: "Photo: Kaboompics, Pexels"
+imageCreditUrl: https://www.pexels.com/photo/crop-man-writing-on-carton-box-4506262/
 ---
 
 The truck is gone. The boxes are in. It's late, and you need one thing: the phone charger, the kids'

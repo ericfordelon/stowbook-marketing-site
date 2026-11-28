@@ -9,10 +9,11 @@ const { post } = Astro.props;
 const { Content } = await render(post);
 const date = post.data.date.toLocaleDateString("en-US", { month: "long", day: "numeric", year: "numeric", timeZone: "UTC" });
 ---
-<Site title={post.data.title} description={post.data.description}>
+<Site title={post.data.title} description={post.data.description} image={post.data.image}>
 	<article class="wrap narrow page post">
 		<p class="date"><a href="/blog">Blog</a> · {date}</p>
 		<h1>{post.data.title}</h1>
+		{post.data.image && <img class="hero" src={post.data.image} alt="" width="1600" height="900" />}
 		<Content />
 		<aside class="cta">
 			<p><strong>Stowbook</strong> is a home inventory app for iPhone and iPad, shared with your household, kept in your own iCloud. It's free while we test it.</p>
@@ -25,5 +26,6 @@ const date = post.data.date.toLocaleDateString("en-US", { month: "long", day: "n
 	.post :global(p), .post :global(li) { font-size: 1.08rem; }
 	.post :global(blockquote) { margin: 1.5rem 0; padding: .2rem 1.2rem; border-left: 4px solid var(--teal); color: var(--muted); }
 	.post :global(img) { border-radius: 14px; border: 1px solid var(--line); display: block; margin: 1.5rem auto; max-width: 340px; }
+	.post .hero { max-width: 100%; width: 100%; margin: 1.5rem 0 2rem; border: none; }
 	.cta { margin-top: 3rem; padding: 1.5rem; background: var(--soft); border-radius: 16px; }
 </style>

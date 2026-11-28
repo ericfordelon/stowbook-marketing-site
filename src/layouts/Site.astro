@@ -1,6 +1,6 @@
 ---
-interface Props { title?: string; description?: string; }
-const { title, description = "Stowbook is a home inventory app for iPhone, iPad and Mac. Know where everything is, with your data in your own iCloud." } = Astro.props;
+interface Props { title?: string; description?: string; image?: string; }
+const { title, image = "/icon.png", description = "Stowbook is a home inventory app for iPhone, iPad and Mac. Know where everything is, with your data in your own iCloud." } = Astro.props;
 const fullTitle = title ? `${title} · Stowbook` : "Stowbook: know where everything is";
 const path = Astro.url.pathname.replace(/\/$/, "") || "/";
 const section = "/" + (path.split("/")[1] ?? "");
@@ -22,7 +22,8 @@ const nav = [
 		<link rel="apple-touch-icon" href="/apple-touch-icon.png" />
 		<meta property="og:title" content={fullTitle} />
 		<meta property="og:description" content={description} />
-		<meta property="og:image" content="https://stowbook.com/icon.png" />
+		<meta property="og:image" content={new URL(image, "https://stowbook.com").href} />
+		<meta name="twitter:card" content={image === "/icon.png" ? "summary" : "summary_large_image"} />
 		<meta name="theme-color" content="#1d5fa6" />
 	</head>
 	<body>

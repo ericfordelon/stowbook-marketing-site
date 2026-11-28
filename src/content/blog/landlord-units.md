@@ -2,6 +2,7 @@
 title: "Which fridge is in which unit?"
 description: "For people with a rental or two: the appliance model numbers, the spare parts in the garage, and what's in each unit, without a property management system."
 date: 2026-11-20T18:00:00Z
+category: small-business
 draft: false
 image: /blog/landlord-units.jpg
 imageCredit: "Photo: Jakub Zerdzicki, Pexels"

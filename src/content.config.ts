@@ -9,6 +9,7 @@ const blog = defineCollection({
 		description: z.string(),
 		date: z.coerce.date(),
 		draft: z.boolean().default(false),
+		category: z.enum(["home", "storage", "small-business"]),
 		image: z.string().optional(),
 		// "Photo: Name, Pexels" with a link, shown under the feature image.
 		imageCredit: z.string().optional(),

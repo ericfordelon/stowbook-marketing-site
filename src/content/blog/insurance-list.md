@@ -2,6 +2,7 @@
 title: "Could you list everything in your living room?"
 description: "If you ever have to make an insurance claim, someone will ask you for a list of what you lost. It's much easier to make that list on an ordinary Tuesday."
 date: 2026-11-28T07:00:00Z
+category: storage
 draft: false
 image: /blog/insurance-list.jpg
 imageCredit: "Photo: Gabriela Pons, Pexels"

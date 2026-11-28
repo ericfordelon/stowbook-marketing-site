@@ -2,6 +2,7 @@
 title: "Is it in the truck, the garage, or the last job?"
 description: "For contractors, handymen and anyone whose tools travel: the drive back for a tool, the one you lent and never got back, and the one you bought twice."
 date: 2026-11-13T18:00:00Z
+category: small-business
 draft: false
 image: /blog/contractor-tools.jpg
 imageCredit: "Photo: Orhun Rüzgar ÖZ, Pexels"

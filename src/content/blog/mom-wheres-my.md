@@ -2,6 +2,7 @@
 title: "“Mom, where's my…?”"
 description: "The cleats, the charger, the swim goggles we already own. A mom on being the person everyone asks, and buying things her family already has."
 date: 2026-11-28T03:00:00Z
+category: home
 draft: false
 image: /blog/mom-wheres-my.jpg
 imageCredit: "Photo: Lisa Fotios, Pexels"

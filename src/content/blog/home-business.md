@@ -2,6 +2,7 @@
 title: "When your business lives in your garage"
 description: "Etsy shops, resellers, crafters, home bakers. When the stock and supplies live in the garage, the spare room and the car, you lose time and money looking for things you already have."
 date: 2026-11-06T18:00:00Z
+category: small-business
 draft: false
 image: /blog/home-business.jpg
 imageCredit: "Photo: Jonathan Borba, Pexels"

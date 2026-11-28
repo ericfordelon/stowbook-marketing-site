@@ -1,27 +1,14 @@
 ---
 import { getCollection } from "astro:content";
 import Site from "../../layouts/Site.astro";
+import BlogList from "../../components/BlogList.astro";
 const posts = (await getCollection("blog", (p) => !p.data.draft))
 	.sort((a, b) => b.data.date.valueOf() - a.data.date.valueOf());
-const fmt = (d: Date) => d.toLocaleDateString("en-US", { month: "long", day: "numeric", year: "numeric", timeZone: "America/Los_Angeles" });
 ---
 <Site title="Blog" description="Notes on keeping track of the things in your home, from the people making Stowbook.">
 	<div class="wrap narrow page">
 		<h1>Blog</h1>
 		<p class="lead">Notes on keeping track of the things in your home.</p>
-		{posts.length === 0 && <p>First post coming soon.</p>}
-		{posts.map((p) => (
-			<article class="post-card">
-				{p.data.image && <a href={`/blog/${p.id}`}><img src={p.data.image} alt="" width="1600" height="900" /></a>}
-				<h2><a href={`/blog/${p.id}`}>{p.data.title}</a></h2>
-				<p class="date">{fmt(p.data.date)}</p>
-				<p>{p.data.description}</p>
-			</article>
-		))}
+		<BlogList posts={posts} />
 	</div>
 </Site>
-<style>
-	.post-card img { border-radius: 14px; margin-top: 1.5rem; display: block; }
-	.post-card h2 { margin-bottom: .2rem; }
-	.date { color: var(--muted); font-size: .9rem; margin: 0 0 .5rem; }
-</style>

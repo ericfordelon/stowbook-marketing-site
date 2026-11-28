@@ -2,6 +2,7 @@
 title: "Only one person in your house knows where anything is"
 description: "Every household has a human search engine. It's exhausting for them, and the house stops working when they're away. Here's how to share the map."
 date: 2026-11-28T02:00:00Z
+category: home
 draft: false
 image: /blog/only-one-person-knows.jpg
 imageCredit: "Photo: SHVETS production, Pexels"

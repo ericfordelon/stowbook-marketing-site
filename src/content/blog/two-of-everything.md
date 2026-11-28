@@ -2,6 +2,7 @@
 title: "You own two of everything you can't find"
 description: "The second tape measure, the third phone charger, the scissors that are definitely somewhere. Why it keeps happening, and what actually stops it."
 date: 2026-11-27T18:00:00Z
+category: home
 draft: false
 image: /blog/two-of-everything-photo.jpg
 imageCredit: "Photo: Erik Mclean, Pexels"

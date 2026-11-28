@@ -1,0 +1,21 @@
+---
+import { getCollection } from "astro:content";
+import Site from "../../../layouts/Site.astro";
+import BlogList from "../../../components/BlogList.astro";
+import { categories } from "../../../blog";
+export async function getStaticPaths() {
+	const all = await getCollection("blog", (p) => !p.data.draft);
+	return categories.map((c) => ({
+		params: { category: c.slug },
+		props: { category: c, posts: all.filter((p) => p.data.category === c.slug).sort((a, b) => b.data.date.valueOf() - a.data.date.valueOf()) },
+	}));
+}
+const { category, posts } = Astro.props;
+---
+<Site title={`${category.label} · Blog`} description={category.blurb}>
+	<div class="wrap narrow page">
+		<h1>{category.label}</h1>
+		<p class="lead">{category.blurb}</p>
+		<BlogList posts={posts} current={category.slug} />
+	</div>
+</Site>

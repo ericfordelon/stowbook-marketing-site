@@ -2,6 +2,7 @@
 title: "The storage unit you pay for and never open"
 description: "Every month you pay rent on boxes you can't see into. Why storage units turn into a black hole, and how to get your things back without unpacking all of it."
 date: 2026-11-28T05:00:00Z
+category: storage
 draft: false
 image: /blog/storage-unit.jpg
 imageCredit: "Photo: Jan van der Wolf, Pexels"

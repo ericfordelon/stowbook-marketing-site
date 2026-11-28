@@ -1,9 +1,9 @@
 ---
 title: "Moving house without losing track of everything you own"
 description: "Forty boxes marked KITCHEN and MISC, and three weeks later you still can't find the passports. How to pack so you can find anything in the new house, without opening every box."
-date: 2026-11-28T18:00:00Z
+date: 2026-11-28T16:00:00Z
 category: home
-draft: true
+draft: false
 image: /blog/moving-house.jpg
 imageAlt: "A hand writing KITCHEN on a cardboard moving box with a black marker"
 imageCredit: "Photo: Kaboompics, Pexels"

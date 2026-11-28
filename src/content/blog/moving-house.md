@@ -98,6 +98,25 @@ On the other side, search for "passports" and see *New house › Office › Box 
 move its things to the shelf or cabinet they ended up in. The boxes that go straight to the garage stay
 listed, so you know what's in them without opening them.
 
+### Collections for the move
+
+A box can only be in one room, but it can be in as many **collections** as you like. Collections are
+lists that cut across rooms, and they're handy for a move:
+
+- **Open first night:** the boxes with bedding, the coffee maker and the kids' favorite things. Whoever
+  is unloading opens the collection and knows which boxes come off the truck first.
+- **Fragile:** the boxes with glassware and frames, so nobody stacks the books on top of them.
+- **To sell** and **To donate:** while you purge, add things here instead of making piles. When the
+  donation run happens, the list is the checklist.
+- **Goes to storage:** the boxes that skip the house and go to the garage, the attic or the storage unit.
+- **Check for damage:** anything that arrived dented or cracked, with photos, for the moving company's
+  claim.
+
+Collections stay with things when they move. Pack Box 14 in the old house, put it in **Open first
+night**, move it to the new house's kitchen, and it's still in the collection. Select several boxes to
+add them all at once. Once a box is unpacked, choose **Remove from Collection**. The box and everything
+in it stay put. Only the label comes off.
+
 Share the house with everyone moving with you, so the person unloading the truck can find the coffee
 maker without asking you. Your list stays in your own iCloud.
 

@@ -14,6 +14,7 @@ const faqs = [
 	{ q: "What happens when I reach 50?", a: "Nothing you've added goes away, and you can still find, edit, move and share all of it. To add more, unlock unlimited for $4.99." },
 	{ q: "Is it really one time?", a: "Yes. Pay once and Stowbook is unlimited for good. No subscription, no renewal." },
 	{ q: "What about while you're testing?", a: "During testing on TestFlight everything is free and unlimited. Pricing starts when Stowbook launches on the App Store." },
+	{ q: "I'm testing Stowbook now. Will I have to pay?", a: "No. Everyone who tests Stowbook before it launches gets Unlimited free, for good, as a thank-you. Your inventory carries over too." },
 	{ q: "Where does my data live?", a: "In your own iCloud, whichever you choose. We don't run servers and can't see your inventory." },
 ];
 ---
@@ -40,7 +41,7 @@ const faqs = [
 		<h2>Included in both</h2>
 		<ul class="checks">{included.map((i) => <li>{i}</li>)}</ul>
 
-		<p class="testing"><span class="pill">Early access</span> While we test on TestFlight, Stowbook is free with no limit. <a href="/get-started/">Join the test</a>.</p>
+		<p class="testing"><span class="pill">Early access</span> While we test on TestFlight, Stowbook is free with no limit, and <strong>everyone who tests before launch gets Unlimited free, for good</strong>, as our thank-you. <a href="/get-started/">Join the test</a>.</p>
 
 		<h2>Questions</h2>
 		{faqs.map((f) => <details><summary>{f.q}</summary><p>{f.a}</p></details>)}

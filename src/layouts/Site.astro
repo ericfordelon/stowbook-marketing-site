@@ -7,6 +7,7 @@ const path = Astro.url.pathname.replace(/\/$/, "") || "/";
 const section = "/" + (path.split("/")[1] ?? "");
 const nav = [
 	{ href: "/get-started/", label: "Get started" },
+	{ href: "/pricing/", label: "Pricing" },
 	{ href: "/help/", label: "Help" },
 	{ href: "/whats-new/", label: "What's new" },
 	{ href: "/blog/", label: "Blog" },
@@ -47,7 +48,7 @@ const nav = [
 		<main><slot /></main>
 		<footer class="foot">
 			<div class="wrap">
-				<p><a href="/get-started/">Get started</a> · <a href="/help/">Help</a> · <a href="/whats-new/">What's new</a> · <a href="/blog/">Blog</a> · <a href="/privacy/">Privacy</a> · <a href="mailto:hello@stowbook.com">Contact</a></p>
+				<p><a href="/get-started/">Get started</a> · <a href="/help/">Help</a> · <a href="/pricing/">Pricing</a> · <a href="/whats-new/">What's new</a> · <a href="/blog/">Blog</a> · <a href="/privacy/">Privacy</a> · <a href="mailto:hello@stowbook.com">Contact</a></p>
 				<p class="small">Stowbook keeps your inventory in your own iCloud. We don't run servers and can't see it.</p>
 				<p class="small">© 2026 Stowbook. iPhone, iPad, Mac and iCloud are trademarks of Apple Inc.</p>
 			</div>

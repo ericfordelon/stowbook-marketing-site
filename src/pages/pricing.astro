@@ -1,0 +1,65 @@
+---
+import Site from "../layouts/Site.astro";
+const included = [
+	"Places, rooms, containers and items, as deep as you like",
+	"Photos, quantities and notes",
+	"Search that shows exactly where something is",
+	"Views: Everything in, Needs a photo, Recently added and more",
+	"List and grid",
+	"Share a place with your household",
+	"iPhone and iPad, synced through your own iCloud",
+];
+const faqs = [
+	{ q: "What counts toward the 50?", a: "Everything you add: places, rooms, containers and items. A garage with two shelves and three bins on them is six." },
+	{ q: "What happens when I reach 50?", a: "Nothing you've added goes away, and you can still find, edit, move and share all of it. To add more, unlock unlimited for $4.99." },
+	{ q: "Is it really one time?", a: "Yes. Pay once and Stowbook is unlimited for good. No subscription, no renewal." },
+	{ q: "What about while you're testing?", a: "During testing on TestFlight everything is free and unlimited. Pricing starts when Stowbook launches on the App Store." },
+	{ q: "Where does my data live?", a: "In your own iCloud, whichever you choose. We don't run servers and can't see your inventory." },
+];
+---
+<Site title="Pricing" description="Stowbook is free for up to 50 things. Unlock unlimited once for $4.99: no subscription.">
+	<div class="wrap narrow page">
+		<h1>Pricing</h1>
+		<p class="lead">Try everything for free. Pay once if you need more room.</p>
+
+		<div class="plans">
+			<section class="plan">
+				<h2>Free</h2>
+				<p class="price">$0</p>
+				<p class="for">Up to <strong>50 things</strong>: places, rooms, containers and items together.</p>
+				<p class="small">Enough for a garage shelf, a closet or a storage unit, to see if Stowbook works for you.</p>
+			</section>
+			<section class="plan featured">
+				<h2>Unlimited</h2>
+				<p class="price">$4.99 <span>one time</span></p>
+				<p class="for"><strong>No limit</strong> on what you add. No subscription.</p>
+				<p class="small">Bought in the app through the App Store.</p>
+			</section>
+		</div>
+
+		<h2>Included in both</h2>
+		<ul class="checks">{included.map((i) => <li>{i}</li>)}</ul>
+
+		<p class="testing"><span class="pill">Early access</span> While we test on TestFlight, Stowbook is free with no limit. <a href="/get-started/">Join the test</a>.</p>
+
+		<h2>Questions</h2>
+		{faqs.map((f) => <details><summary>{f.q}</summary><p>{f.a}</p></details>)}
+	</div>
+</Site>
+<style>
+	.plans { display: grid; grid-template-columns: repeat(auto-fit, minmax(16rem, 1fr)); gap: 1rem; margin: 2rem 0 1rem; }
+	.plan { border: 1px solid var(--line); border-radius: 18px; padding: 1.5rem; background: var(--card); }
+	.plan h2 { margin: 0 0 .25rem; font-size: 1.3rem; }
+	.plan.featured { border: 2px solid var(--teal); }
+	.price { font-size: 2.4rem; font-weight: 700; margin: .25rem 0 .5rem; line-height: 1.1; }
+	.price span { font-size: 1rem; font-weight: 500; color: var(--muted); }
+	.for { margin: 0 0 .5rem; }
+	.plan .small { color: var(--muted); font-size: .92rem; margin: 0; }
+	.checks { list-style: none; padding: 0; }
+	.checks li { padding-left: 1.6rem; position: relative; margin: .4rem 0; }
+	.checks li::before { content: "✓"; position: absolute; left: 0; color: var(--teal); font-weight: 700; }
+	.testing { background: var(--soft); border-radius: 14px; padding: 1rem 1.2rem; margin: 2rem 0; }
+	details { border-bottom: 1px solid var(--line); padding: .8rem 0; }
+	summary { cursor: pointer; font-weight: 600; }
+	details p { color: var(--muted); margin: .5rem 0 0; }
+</style>

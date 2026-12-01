@@ -1,4 +1,5 @@
 User-agent: *
 Allow: /
+Disallow: /l/
 
 Sitemap: https://stowbook.com/sitemap-index.xml

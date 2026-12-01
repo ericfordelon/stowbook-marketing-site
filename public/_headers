@@ -5,3 +5,10 @@
   Cache-Control: public, max-age=604800
 /*.png
   Cache-Control: public, max-age=86400
+# Universal links for Stowbook labels (labels R7.3): iOS and macOS read this as JSON.
+/.well-known/apple-app-site-association
+  Content-Type: application/json
+  Cache-Control: public, max-age=3600
+# Label pages: never indexed (labels R7).
+/l/*
+  X-Robots-Tag: noindex

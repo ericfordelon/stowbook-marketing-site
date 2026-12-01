@@ -1,0 +1,13 @@
+{
+  "applinks": {
+    "details": [
+      {
+        "appIDs": ["KP4763966Q.com.stowbook.stowbook"],
+        "components": [
+          { "/": "/l/", "?": { "id": "?*" }, "comment": "Stowbook labels (labels R7.3)" },
+          { "/": "/l", "?": { "id": "?*" } }
+        ]
+      }
+    ]
+  }
+}

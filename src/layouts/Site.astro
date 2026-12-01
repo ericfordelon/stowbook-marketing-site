@@ -1,6 +1,6 @@
 ---
-interface Props { title?: string; description?: string; image?: string; imageAlt?: string; type?: "website" | "article"; published?: Date; jsonLd?: object | object[]; }
-const { title, image = "/icon.png", imageAlt, type = "website", published, jsonLd, description = "Stowbook is a home inventory app for iPhone, iPad and Mac. Know where everything is, with your data in your own iCloud." } = Astro.props;
+interface Props { title?: string; description?: string; image?: string; imageAlt?: string; type?: "website" | "article"; published?: Date; jsonLd?: object | object[]; analytics?: boolean; noindex?: boolean; }
+const { analytics = true, noindex = false, title, image = "/icon.png", imageAlt, type = "website", published, jsonLd, description = "Stowbook is a home inventory app for iPhone, iPad and Mac. Know where everything is, with your data in your own iCloud." } = Astro.props;
 const fullTitle = title ? `${title} · Stowbook` : "Stowbook: Home Inventory App for iPhone & iPad";
 const canonical = new URL(Astro.url.pathname, "https://stowbook.com").href;
 const path = Astro.url.pathname.replace(/\/$/, "") || "/";
@@ -17,14 +17,15 @@ const nav = [
 <html lang="en">
 	<head>
 		<meta charset="utf-8" />
-		<!-- Google Tag Manager (website analytics only; the app has none: see /privacy) -->
-		<script is:inline>
+		<!-- Google Tag Manager (website analytics only; the app has none: see /privacy). Off on label pages. -->
+		{analytics && <script is:inline>
 			window.dataLayer = window.dataLayer || [];
 			function gtag(){dataLayer.push(arguments);}
 			dataLayer.push({ "gtm.start": new Date().getTime(), event: "gtm.js" });
 			gtag("js", new Date());
-		</script>
-		<script is:inline async src="https://www.googletagmanager.com/gtm.js?id=GTM-WTJNHQJH"></script>
+		</script>}
+		{analytics && <script is:inline async src="https://www.googletagmanager.com/gtm.js?id=GTM-WTJNHQJH"></script>}
+		{noindex && <meta name="robots" content="noindex" />}
 		<meta name="viewport" content="width=device-width, initial-scale=1" />
 		<title>{fullTitle}</title>
 		<meta name="description" content={description} />
@@ -45,7 +46,7 @@ const nav = [
 		<meta name="theme-color" content="#1d5fa6" />
 	</head>
 	<body>
-		<noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-WTJNHQJH" height="0" width="0" style="display:none;visibility:hidden" title=""></iframe></noscript>
+		{analytics && <noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-WTJNHQJH" height="0" width="0" style="display:none;visibility:hidden" title=""></iframe></noscript>}
 		<header class="top">
 			<div class="wrap bar">
 				<a class="brand" href="/"><img src="/icon.png" alt="" width="32" height="32" /> Stowbook</a>

@@ -1,0 +1,17 @@
+---
+// A Stowbook label's QR code opens this page when the app isn't installed (labels R7). It reads
+// nothing from the URL and loads no analytics, so a scan isn't logged with its id.
+import Site from "../../layouts/Site.astro";
+---
+<Site title="A Stowbook label" description="This box or thing has a Stowbook label. Stowbook is a home inventory app for iPhone, iPad and Mac." analytics={false} noindex={true}>
+	<div class="wrap narrow page">
+		<h1>This is a Stowbook label.</h1>
+		<p class="lead">Someone keeps track of this box, bin or thing with Stowbook, a home inventory app for iPhone, iPad and Mac. If it's shared with you, scanning the label opens it in Stowbook and shows what's inside.</p>
+		<div class="card">
+			<strong>Get Stowbook:</strong> it's in early testing on TestFlight, Apple's app for trying apps before they're released.
+			<p class="join"><a class="button" href="https://testflight.apple.com/join/BKasadQS">Join Stowbook on TestFlight</a></p>
+			<a href="/get-started/">How to get started</a>
+		</div>
+		<p>The label holds only a link with a random code. It doesn't say what's inside or whose it is; only people the owner shares with can see that.</p>
+	</div>
+</Site>

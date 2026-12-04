@@ -1,6 +1,60 @@
 ---
 import Site from "../layouts/Site.astro";
 const releases = [
+	{ build: "64", date: "December 3, 2026", items: [
+		"Your own details can be a number, date or money: a new detail name asks for its type, so “Service date” gets a date picker and “Appraisal” a price field. Stowbook remembers the type, and templates keep it.",
+	]},
+	{ build: "63", date: "December 3, 2026", items: [
+		"Detail templates: in Add Detail, “Fill in from a template” gives you one form for a kind of thing (Electronics & Equipment, Furniture, Jewelry & Watches, Art, Collectibles or Vehicles). Fill in what you know; details the thing already has are filled in.",
+		"Save as Template… in a thing's ⋯ menu reuses how its details look.",
+		"New detail names: Value, Year, Dimensions, Make and VIN.",
+	]},
+	{ build: "62", date: "December 3, 2026", items: [
+		"A thing has one Purchase price, Purchased on, Warranty until and Condition: in Add Detail, those it already has say Edit. Other details can still repeat.",
+		"CSV and PDF export keep every detail.",
+	]},
+	{ build: "61", date: "December 3, 2026", items: [
+		"Photos for places: give Home, the storage unit or the cabin its own photo from its ⋯ menu. It shows big at the top of the place and in the list of places.",
+	]},
+	{ build: "60", date: "December 2, 2026", items: [
+		"The Map shows what opens: a line at the top and a small magnifying glass on each room and box say you can tap to look inside. Names stay readable in dark mode.",
+	]},
+	{ build: "59", date: "December 2, 2026", items: [
+		"Export: long-press or right-click a place, room, box, collection or selection and choose Export… for a CSV spreadsheet with every detail, or a PDF report with photos, prices and totals by room, for insurance or your records. Places has Export Everything….",
+		"Dragging something onto any thing puts it inside, not only onto containers.",
+		"The path at the top ends with the current thing's name, and there's one Select button.",
+	]},
+	{ build: "58", date: "December 2, 2026", items: [
+		"iPad: rooms, boxes, views, collections, Favorites and search results take drops as reliably as the sidebar, one thing or several.",
+	]},
+	{ build: "57", date: "December 1, 2026", items: [
+		"iPad sidebar: a drag lands on the row under your finger every time. Hold a dragged thing over a closed room and it opens.",
+	]},
+	{ build: "56", date: "December 1, 2026", items: [
+		"Drag and drop on iPad works on iPadOS 26 and 27: drop a thing onto a room, a container or another thing to move it there, or onto a collection to add it.",
+	]},
+	{ build: "54", date: "December 1, 2026", items: [
+		"On iPhone, Back works the first time after opening a view, collection or Favorites.",
+		"⋯ on a room or thing opens its menu straight away, with Add to Favorites in it.",
+	]},
+	{ build: "53", date: "December 1, 2026", items: [
+		"Fixed: on iPhone (iOS 26), going into a room or back to a place could freeze the app.",
+		"The Map can highlight Recently Added, Needs a Photo, Needs a Name and Has Notes.",
+	]},
+	{ build: "51", date: "December 1, 2026", items: [
+		"The Map: long-press or right-click a place, room or bin and choose Show Map. Every room and bin is a box sized by how much is in it; tap to zoom in. Highlight a collection, your favorites or a search: “where is all the camping gear?” in one picture.",
+	]},
+	{ build: "50", date: "November 30, 2026", items: [
+		"Labels with QR codes: Print Label… on any place, room, box or thing, on Avery 5160 or 5163 sheets, starting anywhere on a partly used sheet. Scan one with the Camera and Stowbook opens right on it, or use Scan to go box after box.",
+		"The code holds only a random link, nothing about what's inside.",
+	]},
+	{ build: "49", date: "November 30, 2026", items: [
+		"Places on iPad and Mac: with two or more places, the sidebar starts with a card for each, with a few photos, how much it holds and who it's shared with. Drag things onto a card to move them there.",
+	]},
+	{ build: "48", date: "November 30, 2026", items: [
+		"A daily card at the top of your places: a short quote about getting organized, or in your first month sometimes a tip for a feature you haven't tried. Swipe it away for the day.",
+		"iPad sidebar: tapping a room with others inside opens it; the arrow opens it in the sidebar.",
+	]},
 	{ build: "47", date: "November 29, 2026", items: [
 		"Search looks everywhere: from any room or place it finds things in all your places, with what's in the room you're in listed first. Tap the place or room above the results to narrow it.",
 	]},

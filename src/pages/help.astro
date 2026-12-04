@@ -1,10 +1,19 @@
 ---
 import Site from "../layouts/Site.astro";
 ---
-<Site title="Help" description="Answers about using Stowbook: places, rooms, photos, search, sync, sharing, iPad and Mac.">
+<Site title="Help" description="Answers about using Stowbook: getting started, places and rooms, labels, details, export, the free plan, sync, sharing, iPad and Mac.">
 	<div class="wrap narrow page">
 		<h1>Help</h1>
 		<p class="lead">Can't find your answer? Email <a href="mailto:hello@stowbook.com?subject=Stowbook%20help">hello@stowbook.com</a>.</p>
+
+		<h2 id="start">Getting started</h2>
+		<details open><summary>How Stowbook is organized</summary>
+			<p><strong>Rooms hold boxes, boxes hold things:</strong> Garage → Red bin → Drill. Start with one room you'd like to sort out, add the boxes and bins in it, then the things inside them. A name is enough; photos and details can come later.</p>
+			<p>Then find anything with search, from any screen: it looks in every place, room and bin and shows where each thing is. Everything is kept in your iCloud and is on your iPhone, iPad and Mac, and you can share a place with your household.</p></details>
+		<details><summary>What are the first steps on Home?</summary>
+			<p>Until you've done them, the card at the top of Home suggests four things: add a room, add a thing, put a thing in a box, and search. Each one ticks itself when you do it, on any of your devices. After that the card goes back to a daily quote or tip.</p></details>
+		<details><summary>Can I see the welcome tour again?</summary>
+			<p>Yes: <em>⋯ → Help → Welcome Tour</em> (on a Mac, <em>Help → Welcome Tour</em>). It doesn't change anything you've added.</p></details>
 
 		<h2 id="basics">The basics</h2>
 		<details><summary>Places, rooms, containers and items: what's the difference?</summary>
@@ -12,7 +21,7 @@ import Site from "../layouts/Site.astro";
 		<details><summary>Do I need a room for everything?</summary>
 			<p>No. Things can sit directly in a place; they show under <em>Not in a room</em>.</p></details>
 		<details><summary>How do I move things?</summary>
-			<p>Long-press something (right-click on a Mac) and choose <em>Move…</em>, or open it and use <em>⋯ → Move</em>. Pick the destination by tapping down through places, rooms and containers, or search for it, then tap <em>Move Here</em>. Everything inside comes along. To move several at once on iPhone, tap <em>Edit</em>, select them, then <em>Move</em>.</p></details>
+			<p>Long-press something (right-click on a Mac) and choose <em>Move…</em>, or open it and use <em>⋯ → Move</em>. Pick the destination by tapping down through places, rooms and containers, or search for it, then tap <em>Move Here</em>. Everything inside comes along. To move several at once, tap <em>Select</em> above the list, pick them, then <em>Move</em>. On iPad and Mac you can also drag things onto a room or container.</p></details>
 		<details><summary>Can I move things to a different place, like my storage unit?</summary>
 			<p>Yes, the same way. If the other place is shared, Stowbook tells you who will be able to see what you're moving. Moving into a shared place needs an internet connection.</p></details>
 		<details><summary>I deleted something by mistake.</summary>
@@ -21,6 +30,28 @@ import Site from "../layouts/Site.astro";
 			<p>Search matches names and notes, ignoring capitals and accents. Inside a room or container, you can search just there or the whole place; with more than one place you can search all of them. Every result shows where it is.</p></details>
 		<details><summary>Photos</summary>
 			<p>Photos are optional. Add them from the camera or your library, several per item. The first one shows in lists; open a photo and choose <em>Use as cover</em> to pick another. Photos are resized to save iCloud space.</p></details>
+
+		<h2 id="labels">Labels and QR codes</h2>
+		<details><summary>How do I print a label for a box?</summary>
+			<p>Long-press the box (right-click on a Mac) and choose <em>Print Label…</em>. Each label has the box's name and a QR code. Print on plain paper, sticker sheets or a label printer.</p></details>
+		<details><summary>How do I see what's in a box from its label?</summary>
+			<p>Tap <em>Scan</em> and point the camera at the label; the box opens in Stowbook.</p></details>
+
+		<h2 id="details">Details and templates</h2>
+		<details><summary>What are details?</summary>
+			<p>Facts about a thing: brand, model, serial number, purchase price, purchased on, warranty until, condition, value and more, or any name you make up. Open a thing and choose <em>Add Detail</em>. A thing has one purchase price, purchase date, warranty date and condition; other details can repeat.</p></details>
+		<details><summary>What's a template?</summary>
+			<p>A ready-made set of details for a kind of thing, like Electronics &amp; Equipment or Vehicles. In <em>Add Detail</em>, pick one under <em>Fill in from a template</em>, fill in what you know and skip the rest. To make your own, open a thing whose details you like and choose <em>⋯ → Save as Template…</em>. Templates save names, never values.</p></details>
+
+		<h2 id="export">Export</h2>
+		<details><summary>Can I get my inventory out, for insurance or a spreadsheet?</summary>
+			<p>Yes. Long-press a place, room, box or collection (or a selection) and choose <em>Export…</em>: a CSV spreadsheet with every detail, or a PDF report with photos, prices and totals by room. On the list of places, <em>⋯ → Export Everything…</em> does all of it.</p></details>
+
+		<h2 id="plan">The free plan</h2>
+		<details><summary>What's free, and what does Unlimited add?</summary>
+			<p>Everything works on the free plan, up to 30 things (places, rooms, containers and items each count). Places shared with you don't count. Unlimited is a one-time purchase, no subscription, and removes the limit. Nothing is ever deleted or locked at the limit; only adding more stops. See <a href="/pricing/">pricing</a>; <em>⋯ → Plan</em> shows your count.</p></details>
+		<details><summary>I'm a tester. Do I have to pay?</summary>
+			<p>No. People who tested Stowbook before launch keep Unlimited for free.</p></details>
 
 		<h2 id="sync">Sync, iCloud and your data</h2>
 		<details><summary>Where is my data?</summary>
@@ -61,6 +92,8 @@ import Site from "../layouts/Site.astro";
 			<p>Not yet during early testing; iPhone and iPad come first through TestFlight.</p></details>
 
 		<h2 id="trouble">Something's wrong</h2>
+		<details open><summary>How do I send feedback?</summary>
+			<p>In the app, <em>⋯ → Help → Send Feedback</em> starts an email to us with the app version and device (nothing from your inventory). In TestFlight builds you can also take a screenshot and send it with a note. Or email <a href="mailto:hello@stowbook.com?subject=Stowbook%20feedback">hello@stowbook.com</a>.</p></details>
 		<details><summary>The app crashed.</summary>
 			<p>Tap <em>Share</em> on the message TestFlight shows, so we get the crash report, and tell us what you were doing.</p></details>
 		<details><summary>Something looks wrong after syncing.</summary>

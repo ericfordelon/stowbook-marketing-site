@@ -1,6 +1,6 @@
 ---
 interface Props { title?: string; description?: string; image?: string; imageAlt?: string; type?: "website" | "article"; published?: Date; jsonLd?: object | object[]; analytics?: boolean; noindex?: boolean; }
-const { analytics = true, noindex = false, title, image = "/icon.png", imageAlt, type = "website", published, jsonLd, description = "Stowbook is a home inventory app for iPhone, iPad and Mac. Know where everything is, with your data in your own iCloud." } = Astro.props;
+const { analytics = true, noindex = false, title, image = "/icon.png", imageAlt, type = "website", published, jsonLd, description = "Stowbook is a home inventory app for iPhone and iPad. Know where everything is, with your data in your own iCloud." } = Astro.props;
 const fullTitle = title ? `${title} · Stowbook` : "Stowbook: Home Inventory App for iPhone & iPad";
 const canonical = new URL(Astro.url.pathname, "https://stowbook.com").href;
 const path = Astro.url.pathname.replace(/\/$/, "") || "/";
@@ -17,10 +17,14 @@ const nav = [
 <html lang="en">
 	<head>
 		<meta charset="utf-8" />
-		<!-- Google Tag Manager (website analytics only; the app has none: see /privacy). Off on label pages. -->
+		<!-- Google Tag Manager (website analytics; separate from the app: see /privacy). Off on label pages.
+		     Consent Mode: analytics cookies wait for a yes in the EEA, UK and Switzerland (cookie banner below). -->
 		{analytics && <script is:inline>
 			window.dataLayer = window.dataLayer || [];
 			function gtag(){dataLayer.push(arguments);}
+			gtag("consent", "default", { ad_storage: "denied", ad_user_data: "denied", ad_personalization: "denied", analytics_storage: "granted" });
+			gtag("consent", "default", { analytics_storage: "denied", wait_for_update: 500, region: ["AT","BE","BG","HR","CY","CZ","DK","EE","FI","FR","DE","GR","HU","IE","IT","LV","LT","LU","MT","NL","PL","PT","RO","SK","SI","ES","SE","IS","LI","NO","GB","CH"] });
+			try { var c = localStorage.getItem("stowbook.cookies"); if (c) gtag("consent", "update", { analytics_storage: c === "yes" ? "granted" : "denied" }); } catch (e) {}
 			dataLayer.push({ "gtm.start": new Date().getTime(), event: "gtm.js" });
 			gtag("js", new Date());
 		</script>}
@@ -58,11 +62,35 @@ const nav = [
 		<main><slot /></main>
 		<footer class="foot">
 			<div class="wrap">
-				<p><a href="/get-started/">Get started</a> · <a href="/help/">Help</a> · <a href="/pricing/">Pricing</a> · <a href="/whats-new/">What's new</a> · <a href="/blog/">Blog</a> · <a href="/privacy/">Privacy</a> · <a href="mailto:hello@stowbook.com">Contact</a></p>
+				<p><a href="/get-started/">Get started</a> · <a href="/help/">Help</a> · <a href="/pricing/">Pricing</a> · <a href="/whats-new/">What's new</a> · <a href="/blog/">Blog</a> · <a href="/privacy/">Privacy</a>{analytics && <> · <button type="button" class="linkish" onclick="stowbookCookies(true)">Cookie settings</button></>} · <a href="mailto:hello@stowbook.com">Contact</a></p>
 				<p class="small">Stowbook keeps your inventory in your own iCloud. We don't run servers and can't see it.</p>
 				<p class="small">© 2026 Stowbook. iPhone, iPad, Mac and iCloud are trademarks of Apple Inc.</p>
 			</div>
 		</footer>
+		{analytics && <div id="cookies" class="cookies" role="dialog" aria-label="Cookies" hidden>
+			<p>We'd like to use Google Analytics cookies to count visits to this website. Nothing from the app is involved. <a href="/privacy/">Privacy</a></p>
+			<div class="cookie-buttons">
+				<button type="button" class="button secondary" onclick="stowbookCookies(false, 'no')">No thanks</button>
+				<button type="button" class="button" onclick="stowbookCookies(false, 'yes')">Accept</button>
+			</div>
+		</div>}
+		{analytics && <script is:inline>
+			// Ask in Europe (by time zone; Consent Mode above holds cookies back by Google's own location too).
+			function stowbookCookies(open, choice) {
+				var box = document.getElementById("cookies");
+				if (open) { box.hidden = false; return; }
+				if (choice) {
+					try { localStorage.setItem("stowbook.cookies", choice); } catch (e) {}
+					gtag("consent", "update", { analytics_storage: choice === "yes" ? "granted" : "denied" });
+				}
+				box.hidden = true;
+			}
+			(function () {
+				var asked = null; try { asked = localStorage.getItem("stowbook.cookies"); } catch (e) {}
+				var tz = ""; try { tz = Intl.DateTimeFormat().resolvedOptions().timeZone || ""; } catch (e) {}
+				if (!asked && /^(Europe|Atlantic\/(Reykjavik|Canary|Madeira|Azores|Faroe))/.test(tz)) stowbookCookies(true);
+			})();
+		</script>}
 	</body>
 </html>
 
@@ -98,11 +126,19 @@ const nav = [
 	nav a[aria-current="page"] { color: var(--text); font-weight: 600; }
 	.foot { border-top: 1px solid var(--line); margin-top: 5rem; padding: 2rem 0 3rem; color: var(--muted); }
 	.foot .small { font-size: .85rem; margin: .3rem 0; }
+	.linkish { font: inherit; color: var(--blue); background: none; border: 0; padding: 0; cursor: pointer; }
+	.cookies { position: fixed; left: 1rem; right: 1rem; bottom: 1rem; z-index: 50; max-width: 34rem; margin: 0 auto;
+		background: var(--card); color: var(--text); border: 1px solid var(--line); border-radius: 18px;
+		padding: 1rem 1.2rem; box-shadow: 0 10px 30px rgba(0,0,0,.18); font-size: .95rem; }
+	.cookies[hidden] { display: none; }
+	.cookies p { margin: 0 0 .8rem; }
+	.cookie-buttons { display: flex; gap: .6rem; justify-content: flex-end; flex-wrap: wrap; }
 	.page { padding: 3rem 0 1rem; }
 	.lead { font-size: 1.2rem; color: var(--muted); }
 	.button { display: inline-block; padding: .8rem 1.3rem; border-radius: 999px; font-weight: 600;
 		background: linear-gradient(135deg, var(--teal), var(--brand-blue)); color: #fff; }
 	.button:hover { text-decoration: none; filter: brightness(1.05); }
+	button.button { border: 0; font: inherit; font-weight: 600; cursor: pointer; }
 	.button.small { padding: .35rem .8rem; font-size: .9rem; margin-left: .4rem; vertical-align: middle; }
 	.button.secondary { background: var(--soft); color: var(--text); border: 1px solid var(--line); }
 	.card { background: var(--card); border: 1px solid var(--line); border-radius: 18px; padding: 1.4rem 1.5rem; }
